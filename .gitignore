@@ -1,0 +1,17 @@
+target/
+**/target/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.log
+
+# Local docs excluded from repository
+docs/CONCEPTION.md
+docs/dossier_conception.html
+docs/fiche_presentation.html
+docs/Fiche_Presentation_Entrainement_Mise_En_Forme.pdf
+docs/openapi.yaml
+docs/postman_collection.json
+docs/presentation.html
+docs/Presentation_Entrainement_Mise_En_Forme.pdf
